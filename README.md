@@ -47,6 +47,32 @@ applicable operator expressly permits the intended use. Operator policies
 may restrict notes or retention even outside active gameplay.
 Poker site names are organization labels, not integrations or endorsements.
 
+## Application screenshots
+
+### Player directory
+
+![Player directory](docs/screenshots/playerDirectory.png)
+
+### Player profile management
+
+![Player editing](docs/screenshots/playerEdit.png)
+
+### Classification management
+
+![Classification manager](docs/screenshots/classificationManager.png)
+
+### Advanced search
+
+![Advanced search](docs/screenshots/advancedSearch.png)
+
+### Backup and restoration
+
+![Database backup and restoration](docs/screenshots/databaseBackupRestore.png)
+
+### Manual note import
+
+![Manual note import](docs/screenshots/importNotes.png)
+
 ## Availability
 
 The intended initial release is free-of-charge proprietary Windows x64 software.
