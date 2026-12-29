@@ -1,0 +1,25 @@
+# Allow only reviewed showcase documents and explicitly selected images.
+# Installers and third-party source archives belong in reviewed release
+# assets, not Git history.
+*
+!/.gitignore
+!/README.md
+!/NOTICE.md
+!/SECURITY.md
+!/SUPPORT.md
+!/assets/
+!/assets/mvrck-wordmark.png
+!/assets/mvrck-mark.png
+!/docs/
+!/docs/USER_GUIDE.md
+!/docs/PRIVACY.md
+!/docs/COMPETITIVE_INTEGRITY.md
+!/docs/TECHNICAL_OVERVIEW.md
+!/docs/RELEASE_NOTES_v1.0.0.md
+!/docs/screenshots/
+!/docs/screenshots/playerDirectory.png
+!/docs/screenshots/playerEdit.png
+!/docs/screenshots/classificationManager.png
+!/docs/screenshots/advancedSearch.png
+!/docs/screenshots/databaseBackupRestore.png
+!/docs/screenshots/importNotes.png
