@@ -4,15 +4,21 @@ MVRCK Poker Notes is a proprietary application developed by Brett Zierath.
 Rights in the application and original brand materials are reserved to the
 extent held. No registered trademark status is asserted.
 
-This independent showcase repository does not contain the proprietary
-application source. The intended v1.0.0 binary distribution is free of
-charge, subject to final approved end-user terms. This notice is not
-the final end-user license or a grant to redistribute the installer.
+The v1.0.0 Windows binary is available free of charge under the end-user
+terms supplied with the installer. This independent repository contains
+product documentation and branding, not proprietary application source.
+This notice does not itself grant a redistribution license.
 
-Applicable third-party licenses remain independent of proprietary product
-terms. Final release materials will include required notices, license texts,
-corresponding source access and instructions for exercising applicable
-third-party rights. No waiver or restriction of those rights is intended.
+Applicable Qt, PySide6 and Shiboken6 library portions are distributed under
+the LGPLv3 licensing option. Independent third-party licenses, including
+their applicable source, modification and replacement rights, take
+precedence over conflicting proprietary terms.
 
-Public availability of documentation does not imply that the software is
-open source. No poker operator affiliation or endorsement is implied.
+[Release assets](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/tag/v1.0.0) include the installer, checksums, version-matched
+upstream source archives and the [recipient notice package](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/download/v1.0.0/MVRCK-Poker-Notes-v1.0.0-Notices.zip).
+See the supplied SOURCE_ACCESS.txt and LIBRARY_REPLACEMENT.txt for details,
+including provenance limitations. Contact the maintainer through the
+repository's support route for applicable additional source or notices.
+
+Public documentation does not make MVRCK open source. No poker operator
+affiliation, endorsement or licensing certification is implied.

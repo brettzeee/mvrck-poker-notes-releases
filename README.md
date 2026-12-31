@@ -9,9 +9,17 @@
 
 ---
 
-**Release status:** Version 1.0.0 has completed internal candidate testing.
-Public downloads are not yet available. Final distribution and licensing
-review is in progress.
+**Release status:** v1.0.0 — publicly available (December 29, 2026).
+
+## Download
+
+[![Download MVRCK Poker Notes](https://img.shields.io/badge/Download-v1.0.0-D4B477?style=for-the-badge)](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/tag/v1.0.0)
+
+Free proprietary software for Windows x64.
+
+[Installer](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/download/v1.0.0/MVRCK-Poker-Notes-Setup-v1.0.0.exe) · [Release assets and checksums](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/tag/v1.0.0) · [User guide](docs/USER_GUIDE.md)
+
+No account, subscription or payment required.
 
 ## A better way to remember
 
@@ -75,11 +83,21 @@ Poker site names are organization labels, not integrations or endorsements.
 
 ## Availability
 
-The intended initial release is free-of-charge proprietary Windows x64 software.
-The internal distribution has been exercised on two Windows devices, including
-an upgrade to v1.0.0 on the secondary device. Final signing, licensing, installer and distribution checks remain
-pending. Downloads and instructions for the approved installer will appear
-here when the release is ready.
+Download the official [v1.0.0 Windows installer](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/download/v1.0.0/MVRCK-Poker-Notes-Setup-v1.0.0.exe) from the
+[release page](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/tag/v1.0.0). Windows 10/11 x64 is the initial target.
+Close all MVRCK instances and make a backup of any existing notebook.
+Compare the installer SHA-256 digest with the release's SHA256SUMS.txt
+before running it. The installer is unsigned; Windows may show an
+unknown-publisher or reputation warning. A matching checksum verifies
+integrity against the published manifest, not publisher authenticity.
+Do not disable Windows protections. If you cannot establish trust, stop
+and contact the maintainer.
+
+Run the installer, review the terms, and launch MVRCK from the Start menu.
+No Python installation or account is required. Program files and notebook
+data are stored separately; retain a separate backup before any upgrade or
+uninstall. Third-party notices are available in the installed licenses
+directory and the [release assets](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/tag/v1.0.0).
 
 ## Project engineering
 
@@ -105,7 +123,7 @@ See the [technical overview](docs/TECHNICAL_OVERVIEW.md) for additional detail.
 - [Privacy and local data](docs/PRIVACY.md)
 - [Competitive integrity](docs/COMPETITIVE_INTEGRITY.md)
 - [Technical overview](docs/TECHNICAL_OVERVIEW.md)
-- [Version 1.0.0 release notes — candidate](docs/RELEASE_NOTES_v1.0.0.md)
+- [Version 1.0.0 release notes](docs/RELEASE_NOTES_v1.0.0.md)
 - [Support](SUPPORT.md) and [security reporting](SECURITY.md)
 
 ## About the developer
@@ -116,7 +134,7 @@ A VoIP and ISP engineer with a background in technical troubleshooting,
 systems administration and software development. MVRCK brings together
 a personal interest in poker, interface design and disciplined engineering.
 
-This repository is the independent product showcase and planned distribution
+This repository is the independent product showcase and public distribution
 hub. The application source and private development history are maintained
 separately. See [NOTICE.md](NOTICE.md) regarding the proprietary product and
 third-party components.

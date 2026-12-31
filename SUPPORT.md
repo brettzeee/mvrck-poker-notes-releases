@@ -1,9 +1,9 @@
 # Support
 
-This repository is a product showcase and planned public distribution hub.
-No public installer is available yet.
+This repository is the public distribution hub. Get the official installer
+from the [release page](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/tag/v1.0.0).
 
-Once the official release is available, use the repository issue tracker
+Use the [repository issue tracker](https://github.com/brettzeee/mvrck-poker-notes-releases/issues)
 for reproducible non-sensitive bugs and feature requests.
 
 Include the application version, Windows version, steps to reproduce,

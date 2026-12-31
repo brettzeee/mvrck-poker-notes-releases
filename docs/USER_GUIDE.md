@@ -1,8 +1,22 @@
 # User guide
 
-This guide describes the internally tested v1.0.0 candidate. Public installation
-instructions will accompany the approved release. Do not obtain executables
-from unofficial mirrors.
+## Installation
+
+Download the official [v1.0.0 Windows installer](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/download/v1.0.0/MVRCK-Poker-Notes-Setup-v1.0.0.exe) from the
+[release page](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/tag/v1.0.0). Windows 10/11 x64 is the initial target.
+Close all MVRCK instances and make a backup of any existing notebook.
+Compare the installer SHA-256 digest with the release's SHA256SUMS.txt
+before running it. The installer is unsigned; Windows may show an
+unknown-publisher or reputation warning. A matching checksum verifies
+integrity against the published manifest, not publisher authenticity.
+Do not disable Windows protections. If you cannot establish trust, stop
+and contact the maintainer.
+
+Run the installer, review the terms, and launch MVRCK from the Start menu.
+No Python installation or account is required. Program files and notebook
+data are stored separately; retain a separate backup before any upgrade or
+uninstall. Third-party notices are available in the installed licenses
+directory and the [release assets](https://github.com/brettzeee/mvrck-poker-notes-releases/releases/tag/v1.0.0).
 
 ## First launch
 

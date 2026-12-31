@@ -1,6 +1,6 @@
 # Technical overview
 
-Internal v1.0.0 candidate — engineering portfolio summary.
+Public v1.0.0 — engineering portfolio summary.
 
 ## Technology stack
 
@@ -10,7 +10,7 @@ Internal v1.0.0 candidate — engineering portfolio summary.
 - pytest automated validation
 - Git and GitHub Actions continuous integration
 - PyInstaller one-directory Windows packaging
-- Inno Setup internal Windows installer
+- Inno Setup Windows installer
 
 This is a summary of the design, not publication of the proprietary source.
 
@@ -44,15 +44,20 @@ Player identity is scoped by poker site.
 - Windows internal installer tested on two devices.
 - Internal v0.9.0 to v1.0.0 upgrade validated by the developer.
 
-The standalone binary uses a local database and runtime libraries. The
-internal installer is an unsigned test artifact, not a public release.
-Final dependency provenance, licensing, installer, signing and distribution
-checks remain pending.
+The maintainer reports 2,112 automated tests and 93 subtests passed,
+successful internal installation on two Windows devices, an internal
+v0.9.0 to v1.0.0 upgrade, production-installer checksum verification and
+completion of final artifact acceptance and public download checks.
+These are developer-reported results, not independent certification.
+
+The production installer is unsigned; the public release includes source
+and notice assets. The precise upstream build correspondence and embedded
+notice coverage were not independently certified.
 
 ## Repository strategy
 
 Application implementation and private development history are kept apart
-from this independent product documentation repository. The planned
-public distribution will contain reviewed binaries, release documentation,
+from this independent product documentation repository. The
+public distribution contains reviewed binaries, release documentation,
 checksums and applicable third-party license/source materials, not
 proprietary MVRCK application source.
